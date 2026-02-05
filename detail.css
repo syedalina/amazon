@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fffbfb;
+}
+
+.product-data {
+    display: flex;
+    gap: 50px;
+    padding: 12px;
+
+}
+
+.product-data1 img {
+    height: 20rem;
+    border-radius: 24px;
+}
+
+.product-data2 {
+    font-size: 40px;
+
+}
